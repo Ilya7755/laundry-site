@@ -1,8 +1,7 @@
 ﻿body {
     margin: 0;
-    font-family: 'Segoe UI', sans-serif;
-    background: #f8fafc;
-    color: #1e293b;
+    font-family: Arial, sans-serif;
+    background: #f9fafb;
 }
 
 .container {
@@ -19,41 +18,33 @@
 .header .container {
     display: flex;
     justify-content: space-between;
-    align-items: center;
 }
 
 nav a {
     margin-left: 20px;
     text-decoration: none;
-    color: #334155;
 }
 
 .hero {
-    background: linear-gradient(135deg, #3b82f6, #06b6d4);
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("images/hero.jpg") center/cover no-repeat;
     color: white;
     text-align: center;
-    padding: 80px 20px;
+    padding: 120px 20px;
 }
 
 .hero button {
     margin-top: 20px;
     padding: 12px 25px;
-    border: none;
     background: white;
-    color: #3b82f6;
-    font-weight: bold;
+    border: none;
     border-radius: 8px;
-    cursor: pointer;
-}
-
-.services h2 {
-    text-align: center;
 }
 
 .cards {
     display: flex;
     gap: 20px;
-    margin-top: 30px;
+    margin-top: 20px;
 }
 
 .card {
@@ -63,27 +54,22 @@ nav a {
     border-radius: 10px;
     box-shadow: 0 5px 15px rgba(0,0,0,0.05);
     text-align: center;
+    transition: 0.3s;
 }
 
-.process {
-    background: #eef2ff;
-    text-align: center;
-    padding: 50px 20px;
+.card:hover {
+    transform: translateY(-5px);
 }
 
 .steps {
-    display: flex;
-    justify-content: space-around;
-    margin-top: 20px;
-}
-
-.contacts {
+    background: #eef2ff;
     text-align: center;
+    padding: 40px;
 }
 
 footer {
     background: #1e293b;
     color: white;
     text-align: center;
-    padding: 15px;
+    padding: 10px;
 }
