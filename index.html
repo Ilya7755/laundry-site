@@ -1,57 +1,75 @@
 ﻿<!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <title>Прачечная "Чисто+" </title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Прачечная Чисто+</title>
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-    <h1>Прачечная "Чисто+"</h1>
-    <nav>
-        <a href="#services">Услуги</a>
-        <a href="#process">Как работаем</a>
-        <a href="#contacts">Контакты</a>
-    </nav>
+<header class="header">
+    <div class="container">
+        <h1>Чисто+</h1>
+        <nav>
+            <a href="#services">Услуги</a>
+            <a href="#process">Как это работает</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </div>
 </header>
 
 <section class="hero">
-    <h2>Чистая одежда без хлопот</h2>
-    <p>Стираем, сушим и доставляем прямо к вам</p>
-    <button onclick="order()">Оставить заявку</button>
+    <div class="container">
+        <h2>Прачечная с доставкой</h2>
+        <p>Заберём, постираем и вернём — без лишних забот</p>
+        <button>Заказать</button>
+    </div>
 </section>
 
-<section id="services">
-    <h2>Услуги и цены</h2>
-    <ul>
-        <li>Стирка одежды — 5€ / кг</li>
-        <li>Сушка — 3€ / кг</li>
-        <li>Глажка — 4€ / кг</li>
-        <li>Экспресс-услуга — +50%</li>
-    </ul>
+<section id="services" class="services container">
+    <h2>Наши услуги</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Стирка</h3>
+            <p>5€ / кг</p>
+        </div>
+
+        <div class="card">
+            <h3>Сушка</h3>
+            <p>3€ / кг</p>
+        </div>
+
+        <div class="card">
+            <h3>Глажка</h3>
+            <p>4€ / кг</p>
+        </div>
+    </div>
 </section>
 
-<section id="process">
-    <h2>Как мы работаем</h2>
-    <ol>
-        <li>Вы оставляете заявку</li>
-        <li>Мы забираем вещи</li>
-        <li>Стираем и сушим</li>
-        <li>Доставляем обратно</li>
-    </ol>
+<section id="process" class="process">
+    <div class="container">
+        <h2>Как это работает</h2>
+        <div class="steps">
+            <div>📦 Заявка</div>
+            <div>🚚 Забор</div>
+            <div>🧼 Стирка</div>
+            <div>📬 Доставка</div>
+        </div>
+    </div>
 </section>
 
-<section id="contacts">
+<section id="contacts" class="contacts container">
     <h2>Контакты</h2>
-    <p>Телефон: +372 000 0000</p>
-    <p>Email: info@laundry.ee</p>
+    <p>📞 +372 000 0000</p>
+    <p>📧 info@laundry.ee</p>
 </section>
 
 <footer>
-    <p>© 2026 Прачечная "Чисто+"</p>
+    <p>© 2026 Чисто+</p>
 </footer>
 
-<script src="script.js"></script>
 </body>
 </html>
